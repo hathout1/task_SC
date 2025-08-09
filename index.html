@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SVG Playing Card</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=New+Rocker&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <svg width="300" height="500" viewBox="0 0 300 500">
+      <rect
+        x="10"
+        y="10"
+        width="280"
+        height="480"
+        rx="30"
+        ry="30"
+        fill="white"
+        stroke="red"
+        stroke-width="5"
+      />
+
+      <text x="35" y="60" class="card-letter">A</text>
+      <text x="240" y="460" class="card-letter">A</text>
+
+      <g transform="translate(150, 250)">
+        <circle cx="-15" cy="10" r="31" fill="black" />
+        <circle cx="15" cy="10" r="31" fill="black" />
+        <polygon points="-39,-10 39,-10 0,-50" fill="black" />
+        <polygon points="-25,70 0,20 25,70" fill="black" />
+      </g>
+    </svg>
+    <script src="script.js"></script>
+  </body>
+</html>
